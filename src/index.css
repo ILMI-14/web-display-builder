@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.grid-item {
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.grid-item:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.grid-item.selected {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.react-grid-layout {
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+.react-grid-item {
+  border-radius: 8px;
+}
+
+.react-grid-item.react-grid-placeholder {
+  background: #3b82f6;
+  opacity: 0.2;
+  border-radius: 8px;
+}
+
+.react-grid-item > .resizing {
+  opacity: 0.9;
+  z-index: 3;
+}
+
+.react-grid-item > .static {
+  background: #cce5ff;
+}
+
+.react-grid-item > .text {
+  font-size: 24px;
+  text-align: center;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.widget-header {
+  @apply flex items-center justify-between mb-3 pb-2 border-b border-gray-200;
+}
+
+.widget-title {
+  @apply text-sm font-semibold text-gray-700;
+}
+
+.widget-actions {
+  @apply flex gap-1;
+}
+
+.widget-action-btn {
+  @apply p-1 text-gray-400 hover:text-gray-600 cursor-pointer transition-colors;
+}
+
+.widget-action-btn:hover {
+  @apply bg-gray-100 rounded;
+}
